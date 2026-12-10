@@ -11,21 +11,21 @@
 body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:#1f2937;line-height:1.6;background:#fff}
 a{color:inherit}
 header{position:sticky;top:0;z-index:20;background:#111827;color:#fff}
-.nav{max-width:1100px;margin:0 auto;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.nav{max-width:1100px;margin:0 auto;padding:14px 20px;display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:wrap}
 .nav strong{font-size:22px;letter-spacing:-.5px}
 .nav a{text-decoration:none;font-size:15px;opacity:.9}
 .nav-links{display:flex;gap:16px;flex-wrap:wrap}
 .btn{display:inline-block;background:var(--accent);color:#fff!important;padding:12px 20px;border-radius:999px;text-decoration:none;font-weight:700;border:0;cursor:pointer}
 .btn-ghost{background:#fff;color:#111827!important;border:1px solid #e5e7eb}
-.hero{background:#111827;color:#fff;padding:56px 20px 48px}
-.hero-inner{max-width:1100px;margin:0 auto}
+.hero{background:#111827;color:#fff;padding:56px 20px 48px;text-align:center}
+.hero-inner{max-width:1100px;margin:0 auto;text-align:center}
 .hero h1{font-size:clamp(36px,6vw,64px);line-height:1.05;letter-spacing:-1.5px}
-.hero p{max-width:700px;margin:18px 0 24px;color:#cbd5e1;font-size:18px}
-.wrap{max-width:1100px;margin:0 auto;padding:44px 20px}
+.hero p{max-width:700px;margin:18px auto 24px;text-align:center;color:#cbd5e1;font-size:18px}
+.wrap{max-width:1100px;margin:0 auto;padding:44px 20px;text-align:center}
 h2{font-size:32px;letter-spacing:-.8px;margin-bottom:8px}
-.lead{color:var(--muted);margin-bottom:28px;max-width:760px}
+.lead{color:var(--muted);margin:0 auto 28px;max-width:760px;text-align:center}
 .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.card{background:#fff;border:1px solid #e5e7eb;border-radius:20px;padding:24px;box-shadow:0 8px 30px rgba(0,0,0,.06)}
+.card{background:#fff;text-align:center;border:1px solid #e5e7eb;border-radius:20px;padding:24px;box-shadow:0 8px 30px rgba(0,0,0,.06)}
 .card h3{font-size:24px;margin-bottom:12px}
 .card p{white-space:pre-line}
 .badge{display:inline-block;background:#fef3c7;color:#92400e;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;margin-bottom:14px}
@@ -57,7 +57,7 @@ textarea{min-height:120px;resize:vertical}
 .mini-body{padding:18px}
 .mini-nav{display:flex;gap:12px;font-size:13px;opacity:.9;flex-wrap:wrap}
 .chip{display:inline-block;background:#f1f5f9;padding:8px 12px;border-radius:999px;margin:6px 6px 0 0;font-size:14px}
-form{display:grid;gap:14px}
+form{display:grid;gap:14px;max-width:720px;margin:0 auto;text-align:center} form label{display:block;text-align:center} form input,form textarea,form select{text-align:center}
 .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .small{font-size:13px;color:var(--muted)}
 footer{background:#111827;color:#cbd5e1;padding:28px 20px;text-align:center}
@@ -75,7 +75,7 @@ footer{background:#111827;color:#cbd5e1;padding:28px 20px;text-align:center}
 </style>
 </head>
 <body>
-<header><div class="nav"><strong>LaatJeSiteMaken</strong><nav class="nav-links"><a href="#website">Website</a><a href="#design">Design</a><a href="#aandegang">Aan de gang</a><a href="#gereed">Gereed ?</a><a href="#portfolio">Voorbeeld</a><a href="#preview">Live preview</a><a href="#contact">Contact</a></nav><a class="btn" href="#contact">Vraag een website aan</a></div></header>
+<header><div class="nav"><strong>LaatJeSiteMaken</strong><nav class="nav-links"><a href="#website">Website</a><a href="#portfolio">Voorbeeld</a><a href="#contact">Contact</a></nav><a class="btn" href="#contact">Vraag een website aan</a></div></header>
 
 <section class="hero"><div class="hero-inner"><span class="badge">Jouw website, zonder gedoe</span><h1>LaatJeSiteMaken</h1><p>Van idee tot online. Jij levert tekst en foto's aan, ik bouw een mooie, snelle website die er op telefoon én computer goed uitziet.</p><a class="btn" href="#portfolio">Bekijk voorbeeld</a> &nbsp; <a class="btn btn-ghost" href="#contact">Vraag een website aan</a></div></section>
 
@@ -111,26 +111,13 @@ Helemaal blij zullen de bezoekers je website bekijken 🎉</p></article>
 <div class="note">Preview wordt gemaakt van de live site. Even geduld als hij de eerste keer laadt. Werkt de foto niet? Klik dan op “Open www.pekingblaricum.nl”.</div>
 </section>
 
-<section class="wrap" id="preview">
-<h2>Live preview - Probeer het zelf</h2><p class="lead">Dit is hoe jouw site eruit kan zien. Kies een kleur en aantal pagina's, de preview verandert meteen live mee.</p>
-<div class="try">
-<div>
-<label for="kleur">Kleur</label>
-<select id="kleur"><option value="#2563eb">Blauw</option><option value="#e63b2e">Rood</option><option value="#16a34a">Groen</option><option value="#ea580c">Oranje</option><option value="#7c3aed">Paars</option></select>
-<label for="paginas">Aantal pagina's</label>
-<select id="paginas"><option value="1">1 pagina</option><option value="3" selected>3 pagina's</option><option value="5">5 pagina's</option></select>
-<p class="small" style="margin-top:16px">Zo simpel werkt het: jij kiest kleur + pagina's, ik bouw de rest.</p>
-</div>
-<div class="mini"><div class="mini-head" id="mini-head"><h4>Jouw bedrijf</h4><div class="mini-nav" id="mini-nav"></div></div><div class="mini-body"><h3 style="font-size:22px">Welkom bij jouw website</h3><p style="color:#64748b;margin:8px 0 14px">Dit is een live voorbeeld. Op jouw echte site staat hier jouw eigen tekst, foto's en menukaart / aanbod.</p><span class="chip">Bel &amp; bestel</span><span class="chip">Bekijk aanbod</span><span class="chip">Contact</span></div></div>
-</div>
-</section>
-
 <section class="wrap grey" id="contact">
-<h2>Contact - Vraag een website aan</h2><p class="lead">Vul het formulier in. Je aanvraag wordt direct doorgestuurd naar metallicahs@hotmail.com. Je hoeft geen eigen mailprogramma te gebruiken.</p>
+<h2>Contact - Vraag een website aan</h2>
 <form action="https://formsubmit.co/metallicahs@hotmail.com" method="POST">
 <input type="hidden" name="_subject" value="Nieuwe website aanvraag via LaatJeSiteMaken">
 <input type="hidden" name="_template" value="table">
 <input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="_next" value="https://buzzimessenger.github.io/LaatJeSiteMaken/bedankt.html">
 <input type="text" name="_honey" style="display:none">
 <div class="form-grid">
 <div><label>Naam *</label><input name="Naam" required placeholder="Je naam"></div>
@@ -142,7 +129,7 @@ Helemaal blij zullen de bezoekers je website bekijken 🎉</p></article>
 </div>
 <div><label>Bericht / wensen</label><textarea name="Bericht / wensen" placeholder="Welke kleuren wil je? Hoeveel pagina's? Welke teksten + afbeeldingen moeten erop?"></textarea></div>
 <button class="btn" type="submit">Verzenden →</button>
-<p class="small">Belangrijk voor de eigenaar: bij de allereerste aanvraag stuurt FormSubmit een activatie-mail naar metallicahs@hotmail.com. Klik daarin op Activate / Bevestigen. Daarna komen alle aanvragen direct in je mailbox binnen. Vragen? Mail naar metallicahs@hotmail.com</p>
+
 </form>
 </section>
 </main>
@@ -157,18 +144,6 @@ function refreshShots(){
   phone.src = 'https://image.thum.io/get/width/480/crop/900/https://www.pekingblaricum.nl?v=' + t;
   desk.src = 'https://image.thum.io/get/width/1200/crop/900/https://www.pekingblaricum.nl?v=' + t;
 }
-function updateMini(){
-  var kleur = document.getElementById('kleur').value;
-  var n = parseInt(document.getElementById('paginas').value, 10);
-  document.getElementById('mini-head').style.background = kleur;
-  var pages = ['Home','Aanbod','Over ons','Foto\'s','Contact'];
-  var nav = document.getElementById('mini-nav');
-  nav.innerHTML = pages.slice(0, n).map(function(p){ return '<span>'+p+'</span>'; }).join('');
-}
-document.getElementById('kleur').addEventListener('change', updateMini);
-document.getElementById('paginas').addEventListener('change', updateMini);
-refreshShots();
-updateMini();
 </script>
 </body>
 </html>
