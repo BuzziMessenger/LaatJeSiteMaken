@@ -4,9 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>LaatJeSiteMaken</title>
-<meta name="description" content="LaatJeSiteMaken - Jouw website, zonder gedoe.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="favicon.png">
 <link rel="preconnect" href="https://image.thum.io">
 <link rel="preconnect" href="https://s.wordpress.com">
+<link rel="preconnect" href="https://www.pekingblaricum.nl">
+<meta name="description" content="LaatJeSiteMaken - Jouw website, zonder gedoe.">
 <style>
 *{box-sizing:border-box;margin:0;padding:0} html{scroll-behavior:smooth} section[id]{scroll-margin-top:96px}
 :root{--accent:#e63b2e;--dark:#111827;--light:#f8fafc;--muted:#64748b}
@@ -14,7 +17,7 @@ body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:
 a{color:inherit}
 header{position:sticky;top:0;z-index:20;background:#111827;color:#fff}
 .nav{max-width:1100px;margin:0 auto;padding:14px 20px;display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:wrap}
-.logo{font-size:22px;letter-spacing:-.5px;font-weight:800;text-decoration:none} .nav strong{font-size:22px;letter-spacing:-.5px}
+.logo{display:inline-flex;align-items:center;gap:2px;font-size:22px;letter-spacing:-.5px;font-weight:800;text-decoration:none;color:#fff} .logo-l{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,#e63b2e,#f97316);color:#fff;font-size:20px;line-height:1;margin-right:2px} .nav strong{font-size:22px;letter-spacing:-.5px}
 .nav a{text-decoration:none;font-size:15px;opacity:.9}
 .nav-links{display:flex;gap:16px;flex-wrap:wrap}
 .btn{display:inline-block;background:var(--accent);color:#fff!important;padding:12px 20px;border-radius:999px;text-decoration:none;font-weight:700;border:0;cursor:pointer}
@@ -35,11 +38,11 @@ h2{font-size:32px;letter-spacing:-.8px;margin-bottom:8px}
 /* Portfolio */
 .devices{display:grid;grid-template-columns:1fr 1.6fr;gap:24px;align-items:start}
 .device-label{font-weight:800;margin-bottom:10px;text-align:center}
-.phone{width:min(100%,340px);margin:0 auto;background:#0f172a;border-radius:42px;padding:12px;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+.phone{width:min(100%,320px);margin:0 auto;background:#0f172a;border-radius:42px;padding:12px;box-shadow:0 20px 50px rgba(0,0,0,.25)}
 .phone-notch{height:22px;display:flex;justify-content:center}
 .phone-notch span{width:90px;height:14px;background:#0f172a;border-radius:999px;display:block;border:2px solid #334155}
-.phone-screen{background:#fff;border-radius:30px;overflow:hidden;aspect-ratio:400/720}
-.phone-screen img,.desktop-screen img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.phone-screen{background:#fff;border-radius:30px;overflow:hidden;aspect-ratio:390/780}
+.phone-screen iframe{width:100%;height:100%;border:0;display:block} .desktop-screen img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
 .desktop{background:#111827;border-radius:16px;padding:10px 10px 14px;box-shadow:0 20px 50px rgba(0,0,0,.25);max-width:100%;width:100%}
 .desktop-bar{background:#1f2937;border-radius:10px 10px 0 0;padding:10px 12px;display:flex;align-items:center;gap:8px;color:#e5e7eb}
 .dot{width:11px;height:11px;border-radius:50%}
@@ -77,7 +80,7 @@ footer{background:#111827;color:#cbd5e1;padding:28px 20px;text-align:center}
 </style>
 </head>
 <body>
-<header><div class="nav"><a href="#top" class="logo">LaatJeSiteMaken</a><nav class="nav-links"><a href="#hoe-het-werkt">Website</a><a href="#portfolio">Voorbeeld</a><a href="#contact">Contact</a></nav><a class="btn" href="#contact">Vraag een website aan</a></div></header>
+<header><div class="nav"><a href="#top" class="logo"><span class="logo-l">L</span>aatJeSiteMaken</a><nav class="nav-links"><a href="#hoe-het-werkt">Website</a><a href="#portfolio">Voorbeeld</a><a href="#contact">Contact</a></nav><a class="btn" href="#contact">Vraag een website aan</a></div></header>
 
 <section class="hero"><div class="hero-inner"><span class="badge">Jouw website, zonder gedoe</span><h1>LaatJeSiteMaken</h1><p>Van idee tot online. Jij levert tekst en foto's aan, ik bouw een mooie, snelle website die er op telefoon én computer goed uitziet.</p><a class="btn" href="#portfolio">Bekijk voorbeeld</a> &nbsp; <a class="btn btn-ghost" href="#contact">Vraag een website aan</a></div></section>
 
@@ -109,13 +112,13 @@ je website bekijken 🎉</p></article>
 </section>
 
 <section class="wrap grey" id="portfolio">
-<h2>Voorbeeld - Peking Blaricum</h2><p class="lead">Zo ziet de site eruit. Klik op Vernieuw als je de allernieuwste versie wil zien.</p>
+<h2>Voorbeeld - Peking Blaricum</h2><p class="lead">Zo ziet de site eruit. Op je telefoon zie je hem live, op je computer als foto. Klik op Vernieuw voor de allernieuwste versie.</p>
 <div class="devices">
-<div><div class="device-label">Op je telefoon</div><div class="phone"><div class="phone-notch"><span></span></div><div class="phone-screen"><img id="shot-phone" alt="Voorbeeld Peking Blaricum op telefoon - www.pekingblaricum.nl" loading="eager" fetchpriority="high"></div></div></div>
+<div><div class="device-label">Op je telefoon</div><div class="phone"><div class="phone-notch"><span></span></div><div class="phone-screen"><iframe id="frame-phone" src="https://www.pekingblaricum.nl" title="Peking Blaricum op telefoon - live" loading="eager"></iframe></div></div></div>
 <div><div class="device-label">Op je computer</div><div class="desktop"><div class="desktop-bar"><span class="dot" style="background:#ef4444"></span><span class="dot" style="background:#f59e0b"></span><span class="dot" style="background:#22c55e"></span><span class="urlbar">🔒 www.pekingblaricum.nl</span></div><div class="desktop-screen"><img id="shot-desktop" alt="Voorbeeld Peking Blaricum op computer - www.pekingblaricum.nl" loading="eager" fetchpriority="high"></div></div><div class="desktop-stand"></div></div>
 </div>
-<div class="center"><button class="btn" type="button" onclick="refreshShots()">Vernieuw live preview</button><a class="btn btn-ghost" href="https://www.pekingblaricum.nl" target="_blank" rel="noopener">Open www.pekingblaricum.nl</a></div>
-<div class="note">Preview laadt mee. Werkt de foto niet? Klik dan op “Open www.pekingblaricum.nl”.</div>
+<div class="center"><button class="btn" type="button" onclick="refreshShots()">Vernieuw preview</button><a class="btn btn-ghost" href="https://www.pekingblaricum.nl" target="_blank" rel="noopener">Open www.pekingblaricum.nl</a></div>
+<div class="note">Telefoon = live site, computer = foto. Werkt iets niet? Klik dan op “Open www.pekingblaricum.nl”.</div>
 </section>
 
 <section class="wrap grey" id="contact">
@@ -143,27 +146,15 @@ je website bekijken 🎉</p></article>
 <footer>LaatJeSiteMaken</footer>
 
 <script>
-function shotUrls(bust){
-  var q = bust ? '?v=' + Date.now() : '';
-  return {
-    phone: 'https://image.thum.io/get/width/400/crop/720/https://www.pekingblaricum.nl' + q,
-    desk: 'https://image.thum.io/get/width/1200/crop/750/https://www.pekingblaricum.nl' + q
-  };
-}
 function refreshShots(){
-  var u = shotUrls(true);
-  document.getElementById('shot-phone').src = u.phone;
-  document.getElementById('shot-desktop').src = u.desk;
+  var f = document.getElementById('frame-phone');
+  if(f){ f.src = f.src; }
+  var d = document.getElementById('shot-desktop');
+  if(d){ d.src = 'https://image.thum.io/get/width/1200/crop/750/https://www.pekingblaricum.nl?v=' + Date.now(); }
 }
-// Bij openen: GEEN nieuwe render forceren, dus meteen snel uit cache.
-// Alleen als thum.io faalt, fallback naar de snelle mShots-versie.
-var phoneImg = document.getElementById('shot-phone');
 var deskImg = document.getElementById('shot-desktop');
-phoneImg.onerror = function(){ if(!this.dataset.fb){ this.dataset.fb='1'; this.src='https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.pekingblaricum.nl?w=400'; } };
 deskImg.onerror = function(){ if(!this.dataset.fb){ this.dataset.fb='1'; this.src='https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.pekingblaricum.nl?w=1200'; } };
-var first = shotUrls(false);
-phoneImg.src = first.phone;
-deskImg.src = first.desk;
+deskImg.src = 'https://image.thum.io/get/width/1200/crop/750/https://www.pekingblaricum.nl';
 </script>
 </body>
 </html>
